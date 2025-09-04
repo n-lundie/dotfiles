@@ -1,0 +1,79 @@
+{
+  "editor.fontSize": 16,
+  "editor.fontWeight": "500",
+  "editor.fontFamily": "MesloLGS NF",
+  "editor.lineNumbers": "relative",
+  "editor.cursorStyle": "block",
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always" ,
+    "source.fixAll": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "editor.inlineSuggest.enabled": false,
+  "terminal.integrated.defaultProfile.windows": "Ubuntu-20.04 (WSL)",
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.fontWeight": "bold",
+  "workbench.preferredLightColorTheme": "Gruvbox Light Hard",
+  "workbench.preferredDarkColorTheme": "Gruvbox Dark Medium",
+  "workbench.colorTheme": "Gruvbox Dark Medium",
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  },
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true,
+    "editor.inlayHints.enabled": "off"
+  },
+  "[dockerfile]": {
+    "editor.defaultFormatter": "ms-azuretools.vscode-docker"
+  },
+  "telemetry.telemetryLevel": "off",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "files.exclude": {
+    "**/.classpath": true,
+    "**/.project": true,
+    "**/.settings": true,
+    "**/.factorypath": true
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "window.autoDetectColorScheme": true,
+  "eslint.codeActionsOnSave.rules": null,
+  "eslint.validate": [
+    "javascript", "typescript"
+  ],
+  "prettier.requireConfig": true,
+  "shellformat.effectLanguages": [
+    "dotenv",
+    "shellscript",
+    "gitignore",
+    "properties",
+    "bats"
+  ],
+  "github.copilot.enable": {
+    "shellscript": false
+  },
+  "editor.codeLens": false
+}
